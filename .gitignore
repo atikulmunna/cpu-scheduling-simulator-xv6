@@ -1,0 +1,27 @@
+# Build artifacts
+*.o
+scheduler
+fs.img
+
+# Generated archives and temporary outputs
+*.zip
+*.tar
+*.tar.gz
+
+# Local xv6 clones/worktrees
+xv6-riscv/
+xv6-riscv-riscv/
+xv6-riscv-book/
+
+# Documentation policy for public repo:
+# keep only the xv6 guide, exclude reports/screenshots/generated docs.
+docs/*
+!docs/
+!docs/XV6_RUN_GUIDE.md
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+desktop.ini
